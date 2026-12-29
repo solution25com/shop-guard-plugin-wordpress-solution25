@@ -1,0 +1,263 @@
+/*
+ * guard25 → License, in the guard25 green (design "guard25 · Flow 1", WordPress
+ * screens 1, 8 and 9). Only the guard25 page is styled: the WordPress admin bar
+ * and menu around it stay as in WordPress. Uses the admin's own system font.
+ *
+ * The Plugins screen banner at the end keeps its earlier look.
+ */
+
+/* ------------------------------------------------------------ page */
+
+.guard25-license {
+	color: #1e1e1e;
+	font-size: 14px;
+	line-height: 1.45;
+	-webkit-font-smoothing: antialiased;
+}
+
+/* WordPress admin does not use border-box; sizes below assume it. */
+.guard25-license *,
+.guard25-license *::before,
+.guard25-license *::after { box-sizing: border-box; }
+
+.guard25-license [hidden] { display: none !important; }
+
+.guard25-license a { color: #3f6b2a; }
+.guard25-license a:focus,
+.guard25-license button:focus { box-shadow: none; outline: 0; }
+.guard25-license a:focus-visible,
+.guard25-license button:focus-visible,
+.guard25-license input:focus-visible { outline: 2px solid #3f6b2a; outline-offset: 2px; box-shadow: none; }
+
+/* ------------------------------------------------------------ notices (WordPress notice shape) */
+
+.guard25-license .sg-wn {
+	display: flex; align-items: center; gap: 10px;
+	margin: 0 0 20px; padding: 10px 14px;
+	border-left: 4px solid #dba617; background: #fff;
+	box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+	font-size: 13.5px;
+}
+.guard25-license .sg-wn p { margin: 0; padding: 0; font-size: 13.5px; line-height: 1.45; }
+.guard25-license .sg-wn svg { flex: none; color: #b48c13; }
+.guard25-license .sg-wn.ok { border-left-color: #3f6b2a; }
+.guard25-license .sg-wn.ok svg { color: #3f6b2a; }
+.guard25-license .sg-wn.err { border-left-color: #d63638; }
+.guard25-license .sg-wn.err svg { color: #d63638; }
+
+/* ------------------------------------------------------------ header */
+
+.guard25-license .sg-hero {
+	position: relative; overflow: hidden;
+	display: flex; align-items: center; justify-content: space-between; gap: 24px;
+	padding: 26px 32px; border-radius: 12px; color: #fff;
+	background:
+		radial-gradient(55% 80% at 12% 20%, rgba(44, 92, 30, 0.95) 0%, rgba(44, 92, 30, 0) 70%),
+		radial-gradient(50% 70% at 92% 10%, rgba(206, 236, 168, 0.95) 0%, rgba(206, 236, 168, 0) 70%),
+		radial-gradient(60% 70% at 70% 110%, rgba(130, 184, 96, 0.9) 0%, rgba(130, 184, 96, 0) 70%),
+		linear-gradient(100deg, #2f5a20 0%, #4c7a34 38%, #78a657 75%, #bfdc9e 100%);
+}
+/* License lapsed: same header, in red. */
+.guard25-license .sg-hero.is-off {
+	background:
+		radial-gradient(55% 80% at 12% 20%, rgba(102, 20, 14, 0.95) 0%, rgba(102, 20, 14, 0) 70%),
+		radial-gradient(50% 70% at 92% 10%, rgba(236, 168, 160, 0.8) 0%, rgba(236, 168, 160, 0) 70%),
+		linear-gradient(100deg, #6e1a13 0%, #922a21 40%, #b9483d 78%, #d9877e 100%);
+}
+.guard25-license .sg-hero > * { position: relative; z-index: 1; }
+.guard25-license .sg-logo { display: block; width: auto; height: 24px; margin: 0 0 16px; }
+.guard25-license .sg-hero h1 {
+	max-width: 720px; margin: 0; padding: 0;
+	font-size: 24px; line-height: 1.25; font-weight: 600; letter-spacing: -0.02em; color: #fff;
+}
+.guard25-license .sg-lead { max-width: 640px; margin: 6px 0 0; font-size: 15px; line-height: 1.55; color: rgba(255, 255, 255, 0.9); }
+.guard25-license .sg-ha { display: flex; align-items: center; flex-wrap: wrap; flex: none; gap: 12px 24px; }
+.guard25-license .sg-wb {
+	display: inline-flex; align-items: center; justify-content: center; gap: 8px; flex: none;
+	height: 48px; padding: 0 22px; border-radius: 8px; background: #fff;
+	color: #24451a; font-size: 15.5px; font-weight: 600; text-decoration: none; white-space: nowrap;
+}
+.guard25-license .sg-wb:hover { background: #eff6e8; color: #24451a; }
+.guard25-license .sg-wb svg { color: #3f6b2a; }
+.guard25-license .sg-ln { color: #fff; font-size: 15px; font-weight: 500; text-decoration: underline; text-underline-offset: 4px; }
+.guard25-license .sg-ln:hover { color: #fff; }
+.guard25-license .sg-hero a:focus-visible { outline-color: #fff; }
+
+/* ------------------------------------------------------------ cards */
+
+.guard25-license .sg-full { margin-top: 20px; }
+.guard25-license .sg-grid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 20px; align-items: start; margin-top: 20px; }
+.guard25-license .sg-card { padding: 28px; border: 1px solid #dcdcde; border-radius: 12px; background: #fff; }
+.guard25-license .sg-card h2 { margin: 0; padding: 0; font-size: 20px; line-height: 1.3; font-weight: 600; letter-spacing: -0.01em; color: #1e1e1e; }
+.guard25-license .sg-card > p { margin: 6px 0 0; font-size: 14px; line-height: 1.55; color: #50575e; }
+.guard25-license .sg-card .sg-muted { margin: 14px 0 0; font-size: 13.5px; color: #646970; }
+.guard25-license .sg-ch { margin-top: 20px; }
+.guard25-license .sg-form { margin: 0; }
+
+/* ------------------------------------------------------------ license key form */
+
+.guard25-license .sg-lb { display: block; margin: 22px 0 8px; font-size: 14px; font-weight: 600; }
+.guard25-license .sg-in {
+	width: 100%; max-width: 440px; height: 44px; min-height: 44px; margin: 0; padding: 0 14px;
+	border: 1px solid #c3c4c7; border-radius: 8px; background: #fff; box-shadow: none;
+	font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 14.5px; line-height: normal; color: #1e1e1e;
+}
+.guard25-license .sg-in::placeholder { color: #8c8f94; opacity: 1; }
+.guard25-license .sg-in:focus { border-color: #3f6b2a; box-shadow: 0 0 0 1px #3f6b2a; outline: 0; }
+.guard25-license .sg-in[aria-invalid="true"] { border-color: #d63638; }
+.guard25-license .sg-in[aria-invalid="true"]:focus { box-shadow: 0 0 0 1px #d63638; }
+
+.guard25-license .sg-ch .sg-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 8px; }
+.guard25-license .sg-ch .sg-row .sg-in { flex: 1; min-width: 220px; }
+
+.guard25-license .sg-err {
+	display: flex; align-items: flex-start; gap: 10px; max-width: 720px;
+	margin: 12px 0 0; padding: 10px 14px;
+	border-left: 4px solid #d63638; background: #fcf0f1; font-size: 13.5px;
+}
+.guard25-license .sg-err svg { flex: none; margin-top: 1px; color: #d63638; }
+.guard25-license .sg-err p { margin: 0; padding: 0; font-size: 13.5px; line-height: 1.45; color: #1e1e1e; }
+
+.guard25-license .sg-filled { margin: 10px 0 0; font-size: 13.5px; font-weight: 500; color: #24451a; }
+.guard25-license .sg-filled:empty { margin: 0; }
+
+.guard25-license .sg-nokey {
+	display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px 20px;
+	max-width: 720px; margin-top: 16px; padding: 14px 18px;
+	border: 1px solid #d5e5c6; border-radius: 10px; background: #fff;
+}
+.guard25-license .sg-nokey p { margin: 0; font-size: 13.5px; line-height: 1.5; color: #3c434a; }
+.guard25-license .sg-nokey b { color: #1e1e1e; font-weight: 600; }
+
+.guard25-license .sg-data { margin-top: 18px; padding: 18px 20px; border-radius: 10px; background: #f5f9f1; }
+.guard25-license .sg-data b { display: block; font-size: 13.5px; font-weight: 600; }
+.guard25-license .sg-data .sg-data__more { margin-top: 14px; }
+.guard25-license .sg-data ul { margin: 8px 0 0; padding-left: 18px; list-style: none; font-size: 13.5px; line-height: 1.5; color: #3c434a; }
+.guard25-license .sg-data li { display: flex; align-items: flex-start; gap: 10px; margin: 0; }
+.guard25-license .sg-data li + li { margin-top: 4px; }
+.guard25-license .sg-data li svg { flex: none; margin-top: 1px; }
+.guard25-license .sg-data p { margin: 10px 0 0; font-size: 13px; color: #646970; }
+
+.guard25-license .sg-legal { max-width: 720px; margin: 16px 0 0; font-size: 13px; line-height: 1.5; color: #50575e; }
+
+/* ------------------------------------------------------------ buttons */
+
+.guard25-license .sg-pb {
+	display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+	height: 44px; margin-top: 20px; padding: 0 22px; border: 0; border-radius: 8px;
+	background: linear-gradient(135deg, #2f5a20 0%, #3f6b2a 45%, #78a657 100%);
+	color: #fff; font-family: inherit; font-size: 15px; font-weight: 600; line-height: 1; text-decoration: none; cursor: pointer;
+}
+.guard25-license .sg-pb:hover { filter: brightness(1.08); color: #fff; }
+.guard25-license .sg-pb[data-ready="false"] { opacity: 0.45; filter: none; }
+.guard25-license .sg-ob {
+	display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+	height: 44px; padding: 0 18px; border: 1px solid #c3c4c7; border-radius: 8px; background: #fff;
+	color: #1e1e1e; font-family: inherit; font-size: 14.5px; font-weight: 500; line-height: 1; text-decoration: none; cursor: pointer;
+}
+.guard25-license .sg-ob:hover { background: #f6f7f7; color: #1e1e1e; }
+.guard25-license .sg-ob.red { color: #dc2626; }
+.guard25-license .sg-ob.red:hover { border-color: #fecaca; background: #fef2f2; color: #dc2626; }
+.guard25-license .sg-bt { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+.guard25-license .sg-bt form { margin: 0; }
+.guard25-license .sg-bt .sg-pb { margin-top: 0; }
+
+/* ------------------------------------------------------------ license details */
+
+.guard25-license .sg-dl { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 12px 28px; margin: 18px 0 0; font-size: 14px; }
+.guard25-license .sg-dl dt { color: #646970; }
+.guard25-license .sg-dl dd { min-width: 0; margin: 0; overflow-wrap: anywhere; color: #1e1e1e; }
+.guard25-license .sg-dl code { margin: 0; padding: 2px 6px; border-radius: 4px; background: #f0f0f1; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 13px; }
+.guard25-license .sg-on { display: inline-flex; align-items: center; gap: 7px; font-weight: 600; color: #3f6b2a; }
+.guard25-license .sg-on i { width: 8px; height: 8px; border-radius: 999px; background: #22a06b; }
+.guard25-license .sg-on.warn { color: #8a6100; }
+.guard25-license .sg-on.warn i { background: #dba617; }
+.guard25-license .sg-on.off { color: #b32d2e; }
+.guard25-license .sg-on.off i { background: #d63638; }
+
+/* ------------------------------------------------------------ protections of the plan */
+
+.guard25-license .sg-pl { margin: 14px 0 0; padding: 0; list-style: none; }
+.guard25-license .sg-pl li { display: flex; align-items: center; gap: 10px; margin: 0; padding: 9px 0; border-bottom: 1px solid #f0f0f1; font-size: 14px; }
+.guard25-license .sg-pl li:last-child { border-bottom: 0; }
+.guard25-license .sg-pl li svg { flex: none; }
+.guard25-license .sg-pl .sg-st { margin-left: auto; padding-left: 12px; font-size: 13px; font-weight: 600; color: #3f6b2a; white-space: nowrap; text-align: right; }
+.guard25-license .sg-pl li.is-off .sg-fn { color: #50575e; }
+.guard25-license .sg-pl li.is-off .sg-st { font-weight: 500; color: #646970; }
+.guard25-license .sg-svc .sg-pl .sg-st { white-space: normal; }
+
+.guard25-license .sg-fg { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px 24px; margin: 18px 0 0; padding: 0; list-style: none; }
+.guard25-license .sg-fg li { display: flex; align-items: flex-start; gap: 10px; margin: 0; }
+.guard25-license .sg-fg li svg { flex: none; margin-top: 1px; }
+.guard25-license .sg-fg b { display: block; font-size: 14px; font-weight: 600; color: #1e1e1e; }
+.guard25-license .sg-fg li span span { display: block; margin-top: 2px; font-size: 13px; line-height: 1.45; color: #50575e; }
+
+/* ------------------------------------------------------------ smaller screens */
+
+@media (max-width: 960px) {
+	.guard25-license .sg-grid { grid-template-columns: minmax(0, 1fr); }
+	.guard25-license .sg-fg { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 782px) {
+	.guard25-license .sg-hero { flex-direction: column; align-items: stretch; padding: 24px 20px; }
+	.guard25-license .sg-hero h1 { font-size: 22px; }
+	.guard25-license .sg-lead { font-size: 15px; }
+	.guard25-license .sg-card { padding: 22px 18px; }
+	.guard25-license .sg-ha { flex-direction: column; align-items: stretch; }
+	.guard25-license .sg-ha .sg-ln { text-align: center; }
+	.guard25-license .sg-pb,
+	.guard25-license .sg-bt form,
+	.guard25-license .sg-bt .sg-ob { width: 100%; }
+	.guard25-license .sg-ch .sg-row .sg-ob { width: 100%; }
+	.guard25-license .sg-in { font-size: 16px; }
+	.guard25-license .sg-fg { grid-template-columns: minmax(0, 1fr); }
+	.guard25-license .sg-nokey .sg-ob { width: 100%; }
+	.guard25-license .sg-dl { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+	.guard25-license .sg-dl dd { margin-bottom: 10px; }
+}
+
+/* ------------------------------------------------------------ plugins screen banner (unchanged look) */
+
+.g25-banner {
+	--g25-ink: #0c0d0e;
+	--g25-grey: #f0f2f5;
+	--g25-blue: #0000ff;
+	--g25-blue-hover: #0000cc;
+	color: var(--g25-ink);
+}
+.g25-banner *,
+.g25-banner *::before,
+.g25-banner *::after { box-sizing: border-box; }
+
+.g25-banner .g25-brand__mark {
+	width: 34px; height: 34px; border-radius: 9px;
+	display: inline-grid; place-items: center;
+	background: #fff; color: var(--g25-blue);
+	font-size: 20px; line-height: 34px; text-align: center;
+}
+.g25-banner .g25-btn {
+	display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+	min-height: 44px; padding: 11px 22px; border-radius: 10px; border: 1px solid transparent;
+	font-size: 15px; font-weight: 700; line-height: 1.1; letter-spacing: -0.01em;
+	text-decoration: none; cursor: pointer; white-space: nowrap;
+	transition: background-color 150ms ease, color 150ms ease, border-color 150ms ease;
+}
+.g25-banner .g25-btn--primary { background: var(--g25-blue); color: #fff; }
+.g25-banner .g25-btn--primary:hover, .g25-banner .g25-btn--primary:focus { background: var(--g25-blue-hover); color: #fff; }
+.g25-banner .g25-btn:focus-visible { outline: 3px solid var(--g25-blue); outline-offset: 2px; box-shadow: none; }
+
+.notice.g25-banner {
+	display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap;
+	margin: 16px 0; padding: 18px 22px; border: 0; border-radius: 14px; color: #fff;
+	background: linear-gradient(160deg, #0000ff 0%, #0000e0 55%, #0000a8 100%);
+}
+.g25-banner__body { display: flex; align-items: center; gap: 14px; }
+.g25-banner p { margin: 0; color: rgba(255, 255, 255, 0.9); font-size: 14px; padding: 0; }
+.g25-banner .g25-banner__title { color: #fff; font-size: 16px; font-weight: 700; margin-bottom: 2px; }
+.g25-banner__actions { display: flex; align-items: center; gap: 18px; }
+.notice.g25-banner .g25-btn--primary { background: #fff; color: var(--g25-ink); text-decoration: none; }
+.notice.g25-banner .g25-btn--primary:hover, .notice.g25-banner .g25-btn--primary:focus { background: var(--g25-grey); color: var(--g25-ink); }
+.notice.g25-banner .g25-banner__dismiss { color: #fff; font-weight: 600; text-underline-offset: 3px; }
+.notice.g25-banner .g25-banner__dismiss:hover, .notice.g25-banner .g25-banner__dismiss:focus { color: #fff; }
+.notice.g25-banner a:focus { outline: 3px solid #fff; outline-offset: 3px; box-shadow: none; }

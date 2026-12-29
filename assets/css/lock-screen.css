@@ -1,0 +1,214 @@
+/* guard25: full-screen lock for accounts with a compromised password. */
+
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+}
+
+body.guard25-lock-page {
+	margin: 0;
+	min-height: 100vh;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 24px;
+	background: #1d0a0a;
+	background-image: repeating-linear-gradient(-45deg, #1d0a0a 0, #1d0a0a 24px, #240c0c 24px, #240c0c 48px);
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+	font-size: 15px;
+	line-height: 1.55;
+	color: #1d2327;
+}
+
+.g25-lock {
+	width: 100%;
+	max-width: 560px;
+	background: #fff;
+	border-radius: 6px;
+	overflow: hidden;
+	box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+}
+
+.g25-lock-banner {
+	display: flex;
+	align-items: center;
+	gap: 16px;
+	padding: 22px 28px;
+	background: #b32d2e;
+	color: #fff;
+}
+
+.g25-lock-icon {
+	flex: none;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 48px;
+	height: 48px;
+	border: 3px solid #fff;
+	border-radius: 50%;
+	font-size: 28px;
+	font-weight: 800;
+	line-height: 1;
+}
+
+.g25-lock-kicker {
+	margin: 0;
+	font-size: 12px;
+	font-weight: 700;
+	letter-spacing: 0.12em;
+	text-transform: uppercase;
+	opacity: 0.85;
+}
+
+.g25-lock-banner h1 {
+	margin: 2px 0 0;
+	font-size: 24px;
+	line-height: 1.25;
+	font-weight: 700;
+}
+
+.g25-lock-body {
+	padding: 24px 28px 28px;
+}
+
+.g25-lock-lead {
+	margin: 0 0 12px;
+}
+
+.g25-lock-locked {
+	margin: 0 0 20px;
+	padding: 12px 14px;
+	background: #fcf0f1;
+	border-left: 4px solid #b32d2e;
+	font-weight: 600;
+	color: #8a2424;
+}
+
+.g25-lock-error {
+	margin: 0 0 16px;
+	padding: 12px 14px;
+	background: #b32d2e;
+	border-radius: 4px;
+	color: #fff;
+	font-weight: 600;
+}
+
+.g25-lock-form label {
+	display: block;
+	margin: 14px 0 6px;
+	font-weight: 600;
+}
+
+.g25-lock-form input[type="password"],
+.g25-lock-form input[type="text"] {
+	width: 100%;
+	padding: 10px 12px;
+	border: 1px solid #8c8f94;
+	border-radius: 4px;
+	font-size: 16px;
+	font-family: Consolas, Monaco, monospace;
+}
+
+.g25-lock-form input:focus {
+	outline: 2px solid #2271b1;
+	outline-offset: 1px;
+	border-color: #2271b1;
+}
+
+.g25-pass-row {
+	display: flex;
+	gap: 8px;
+}
+
+.g25-pass-row input {
+	flex: 1;
+}
+
+.g25-toggle,
+.g25-generate {
+	padding: 8px 14px;
+	border: 1px solid #2271b1;
+	border-radius: 4px;
+	background: #fff;
+	color: #2271b1;
+	font-size: 14px;
+	cursor: pointer;
+}
+
+.g25-generate {
+	margin-top: 12px;
+}
+
+.g25-toggle:hover,
+.g25-generate:hover {
+	background: #f0f6fc;
+}
+
+.g25-rules {
+	margin: 16px 0 20px;
+	padding-left: 20px;
+	color: #50575e;
+	font-size: 14px;
+}
+
+.g25-submit {
+	display: block;
+	width: 100%;
+	padding: 13px 16px;
+	border: 0;
+	border-radius: 4px;
+	background: #b32d2e;
+	color: #fff;
+	font-size: 16px;
+	font-weight: 700;
+	cursor: pointer;
+}
+
+.g25-submit:hover,
+.g25-submit:focus {
+	background: #8a2424;
+}
+
+.g25-lock-logout {
+	margin: 16px 0 0;
+	text-align: center;
+	font-size: 14px;
+}
+
+.g25-lock-logout a {
+	color: #50575e;
+}
+
+/* Neutral tone: the two-factor login step is a normal step, not an alarm. */
+body.g25-tone-neutral {
+	background: #101517;
+	background-image: none;
+}
+
+.g25-tone-neutral .g25-lock-banner {
+	background: #1d2327;
+}
+
+.g25-tone-neutral .g25-submit {
+	background: #2271b1;
+}
+
+.g25-tone-neutral .g25-submit:hover,
+.g25-tone-neutral .g25-submit:focus {
+	background: #135e96;
+}
+
+.g25-lock-form input.g25-code-input {
+	width: 100%;
+	font-size: 22px;
+	letter-spacing: 0.25em;
+	text-align: center;
+}
+
+.g25-hint {
+	margin: 8px 0 18px;
+	color: #50575e;
+	font-size: 14px;
+}

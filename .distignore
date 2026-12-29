@@ -1,0 +1,40 @@
+# Files and folders left out of dist/guard25.zip (bin/build.sh).
+# Patterns as in rsync --exclude-from; a leading / anchors at the plugin root.
+
+# Build and development
+/bin
+/dist
+/build
+/vendor
+/node_modules
+/tests
+/phpcs.xml.dist
+/phpunit.xml.dist
+/composer.json
+/composer.lock
+/package.json
+/package-lock.json
+/.distignore
+/.git
+/.github
+/.gitignore
+/.gitattributes
+/.editorconfig
+/.phpcs-cache
+/.phpunit.result.cache
+*.log
+*.zip
+
+# OS, editor and local tooling files
+.DS_Store
+Thumbs.db
+.idea
+.vscode
+.claude
+.agent
+.agents
+.codex
+CLAUDE.md
+CLAUDE.*
+claude.*
+AGENTS.md

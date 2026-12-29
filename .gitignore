@@ -1,0 +1,42 @@
+# Dependencies
+/vendor/
+/node_modules/
+
+# Build output
+/build/
+/dist/
+*.zip
+
+# Tool caches
+.phpcs-cache
+.phpunit.result.cache
+.phpunit.cache/
+
+# Logs
+*.log
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local AI and agent tooling (never commit)
+.claude/
+.agent/
+.agents/
+.codex/
+CLAUDE.md
+CLAUDE.*
+claude.*
+AGENTS.md
+.ai/
+.cursor/
+.windsurf/
+codex.*
+CODEX.*
+.coderabbit.yaml
+bitbucket-pipelines.yml
+review/
+reviews/
+*PLAN*.md
